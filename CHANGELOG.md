@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [v1.5.1] - 2026-09-11
+
+### Added
+- Season info in the day logs for a 365 day long year as well.
+
+### Updated
+- Position of shop items.
+
 ## [v1.5.0] - 2026-08-13
 
 ### Added

@@ -47,9 +47,9 @@ namespace Climate
             MakeShopItem("shop item 320", scenery.transform, new Vector3(1546.15f, 7.026f, -360.72f), new Vector3(78.5f, 325f, 0f), Items.Barometer);
             MakeShopItem("shop item 321", scenery.transform, new Vector3(1546.2f, 6.836f, -361.8f), new Vector3(78.5f, 325f, 0f), Items.Thermometer);
             MakeShopItem("shop item 322", scenery.transform, new Vector3(1547.1f, 6.836f, -361.2f), new Vector3(78.5f, 325f, 0f), Items.Hygrometer);
-            MakeShopItem("shop item 323", scenery.transform, new Vector3(1543.35f, 8.196f, -361.9f), new Vector3(0f, 328f, 0f), Items.WinterWindMap);
+            MakeShopItem("shop item 323", scenery.transform, new Vector3(1543.25f, 8.05f, -361.7f), new Vector3(0f, 328f, 0f), Items.WinterWindMap);
             MakeShopItem("shop item 324", scenery.transform, new Vector3(1546.2f, 6.97f, -361f), new Vector3(77f, 328f, 20f), Items.SpringAutumnWindMap);
-            MakeShopItem("shop item 325", scenery.transform, new Vector3(1546.1f, 8.196f, -360.18f), new Vector3(0f, 328f, 0f), Items.SummerWindMap);
+            MakeShopItem("shop item 325", scenery.transform, new Vector3(1545.95f, 8.05f, -360f), new Vector3(0f, 328f, 0f), Items.SummerWindMap);
         }
 
         internal static void FortAestrin()
@@ -87,9 +87,9 @@ namespace Climate
             MakeShopItem("shop item (320)", scenery.transform, new Vector3(-48.447f, 2.95f, 44.35f), new Vector3(77f, 180f, 0f), Items.Barometer);
             MakeShopItem("shop item (321)", scenery.transform, new Vector3(-48.166f, 2.85f, 44.82f), new Vector3(77f, 180f, 0f), Items.Thermometer);
             MakeShopItem("shop item (322)", scenery.transform, new Vector3(-48.716f, 2.85f, 44.82f), new Vector3(77f, 180f, 0f), Items.Hygrometer);
-            MakeShopItem("shop item (323)", scenery.transform, new Vector3(-46.7f, 4.5f, 42.75f), new Vector3(0f, 180f, 0f), Items.WinterWindMap);
-            MakeShopItem("shop item (324)", scenery.transform, new Vector3(-47.75f, 4.5f, 42.75f), new Vector3(0f, 180f, 0f), Items.SpringAutumnWindMap);
-            MakeShopItem("shop item (325)", scenery.transform, new Vector3(-48.8f, 4.5f, 42.75f), new Vector3(0f, 180f, 0f), Items.SummerWindMap);
+            MakeShopItem("shop item (323)", scenery.transform, new Vector3(-46.7f, 4.73f, 44.835f), new Vector3(0f, 180f, 0f), Items.WinterWindMap);
+            MakeShopItem("shop item (324)", scenery.transform, new Vector3(-47.75f, 4.73f, 44.835f), new Vector3(0f, 180f, 0f), Items.SpringAutumnWindMap);
+            MakeShopItem("shop item (325)", scenery.transform, new Vector3(-48.8f, 4.73f, 44.835f), new Vector3(0f, 180f, 0f), Items.SummerWindMap);
         }
 
         internal static void DragonCliffs()

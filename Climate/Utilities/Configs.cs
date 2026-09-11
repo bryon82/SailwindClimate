@@ -21,6 +21,7 @@ namespace Climate
                 "Days In A Year",
                 92,
                 new ConfigDescription(yearLengthDesc, new AcceptableValueList<int>(92, 365)));
+            yearLength.SettingChanged += (sender, args) => DateTextUI.UpdateDateText();
 
             enableWinds = config.Bind(
                 "Settings",
